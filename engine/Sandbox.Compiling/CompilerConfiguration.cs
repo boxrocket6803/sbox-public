@@ -129,6 +129,8 @@ partial class Compiler
 				symbols.Remove( "DEBUG" );
 			}
 
+			symbols.Add( "CRYPTID" );
+
 			return symbols;
 		}
 
